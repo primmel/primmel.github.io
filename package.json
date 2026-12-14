@@ -11,6 +11,7 @@
     "check": "astro check",
     "check:links": "node scripts/validate-links.mjs",
     "check:a11y": "node scripts/accessibility-audit.mjs",
+    "check:conformance": "node scripts/site-conformance-check.mjs",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:visual": "npx playwright test"
